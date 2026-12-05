@@ -1,0 +1,22 @@
+{
+  "name": "igor",
+  "displayName": "Igor — PopUp Auditor 2.0 'The Only One'",
+  "version": "1.0.0",
+  "description": "Give it a store URL and get an audit of the store's email pop-ups: a browser walks the store like visitors do on desktop and mobile in about 20 separate sessions and answers 49 checks - targeting by lifecycle, traffic source and on-site behaviour, triggers, offer, mechanics, design, sales - each with what was seen and a screenshot, in an HTML report. Runs on your machine; your own API keys switch on more checks.",
+  "author": {
+    "name": "Claspo",
+    "url": "https://claspo.io"
+  },
+  "repository": "https://github.com/Claspo/popup-auditor-igor",
+  "keywords": [
+    "popups",
+    "email capture",
+    "popup audit",
+    "cro",
+    "ecommerce",
+    "klaviyo",
+    "shopify",
+    "welcome popup",
+    "exit intent"
+  ]
+}

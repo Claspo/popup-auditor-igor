@@ -1,0 +1,5 @@
+*.env
+*.pyc
+.env
+__pycache__/
+igor-audits/

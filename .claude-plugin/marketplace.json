@@ -1,0 +1,15 @@
+{
+  "name": "claspo-popup-auditor",
+  "owner": {
+    "name": "Claspo",
+    "url": "https://claspo.io"
+  },
+  "description": "Igor, Claspo's pop-up auditor: an audit of a store's email pop-ups from its URL.",
+  "plugins": [
+    {
+      "name": "igor",
+      "source": "./",
+      "description": "Igor, PopUp Auditor 2.0: an audit of a store's email pop-ups from its URL - 49 checks with evidence, on desktop and mobile."
+    }
+  ]
+}
