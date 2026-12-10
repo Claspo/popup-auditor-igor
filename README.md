@@ -3,6 +3,9 @@
 Give Claude a store URL; get an audit of the store's email pop-ups: 49 checks, each with what was seen and
 a screenshot, in one HTML report you can send to your team or agency.
 
+This is the public edition of the auditor Claspo's own team runs: the same checks and the same walk of the
+store, but on your own optional keys, with the results kept on your machine.
+
 A browser walks the store the way visitors do, on desktop and on a phone, in about 20 separate sessions
 (pop-up apps remember a closed pop-up, so every "what does a new visitor get here" is a fresh visit): a first
 visit, a visitor landing from an ad on a product page, two categories and two products, someone browsing three
